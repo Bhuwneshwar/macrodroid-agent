@@ -1,0 +1,24 @@
+{
+    "name": "macrodroid-agent",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node smart-ai.js",
+        "dev": "nodemon smart-ai.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.27.0",
+    "dependencies": {
+        "@google/genai": "^1.38.0",
+        "axios": "^1.13.2",
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1",
+        "groq-sdk": "^0.37.0",
+        "mongoose": "^9.1.5",
+        "openai": "^6.17.0"
+    }
+}

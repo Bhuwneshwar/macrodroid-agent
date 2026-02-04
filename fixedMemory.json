@@ -1,0 +1,86 @@
+[
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"goal\",\n  \"summary\": \"The user wants to become a software engineer.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user currently lives in Rautara.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is currently coding.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is currently coding.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is currently coding.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"goal\",\n  \"summary\": \"The user wants to become a software engineer.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user lives in Rautara.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user is currently coding.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is 14 years old.\",\n  \"confidence\": 0.8\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is 14 years old.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user is currently picking up clothes and will place them at home.\",\n  \"confidence\": 0.9\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is picking up clothes and will place them at home.\",\n  \"confidence\": 0.95\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user is planning to make tea and drink it after picking up clothes.\",\n  \"confidence\": 0.95\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user plans to make tea and drink it after picking up clothes and placing them at home.\",\n  \"confidence\": 0.98\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"friend\",\n  \"summary\": \"The user has a friend named Ujjwal who is a teacher.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "```json\n{\n  \"type\": \"friend\",\n  \"summary\": \"The user has a friend named Rahul Ansari.\",\n  \"confidence\": 1.0\n}\n```"
+    },
+    {
+        "role": "user",
+        "content": "```json\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"goal\",\n  \"summary\": \"The user wants to become a software engineer.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user lives in Rautara.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"fact\",\n  \"summary\": \"The user is 14 years old.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"friend\",\n  \"summary\": \"The user has a friend named Ujjwal who is a teacher.\",\n  \"confidence\": 1.0\n}\n```\n```json\n{\n  \"type\": \"friend\",\n  \"summary\": \"The user has a friend named Rahul Ansari.\",\n  \"confidence\": 1.0\n}\n```"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n  \"confidence\": 0.95\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"family\",\n  \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "{\n  \"type\": \"fact\",\n  \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a brother named Bikram.\",\n  \"confidence\": 1.0\n}\n{\n  \"type\": \"family\",\n  \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n  \"confidence\": 1.0\n}"
+    },
+    {
+        "role": "user",
+        "content": "[\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"goal\",\n    \"summary\": \"The user wants to become a software engineer.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"family\",\n    \"summary\": \"The user has a brother named Bikram.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"family\",\n    \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user lives in Rautara.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is 14 years old.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is currently coding.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is picking up clothes and will place them at home.\",\n    \"confidence\": 0.95,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user plans to make tea and drink it after picking up clothes and placing them at home.\",\n    \"confidence\": 0.98,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"friend\",\n    \"summary\": \"The user has a friend named Ujjwal who is a teacher.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"friend\",\n    \"summary\": \"The user has a friend named Rahul Ansari.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  }\n]"
+    },
+    {
+        "role": "user",
+        "content": "[\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user's name is Bhuwneshwar Mandal.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"goal\",\n    \"summary\": \"The user wants to become a software engineer.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"family\",\n    \"summary\": \"The user has a brother named Bikram.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"family\",\n    \"summary\": \"The user has a younger brother named Devendra who is currently studying in a class.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"family\",\n    \"summary\": \"The user has a younger brother named Debansh Mandal.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user lives in Rautara.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is 14 years old.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is currently coding.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user is picking up clothes and will place them at home.\",\n    \"confidence\": 0.95,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"fact\",\n    \"summary\": \"The user plans to make tea and drink it after picking up clothes and placing them at home.\",\n    \"confidence\": 0.98,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"friend\",\n    \"summary\": \"The user has a friend named Ujjwal who is a teacher.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  },\n  {\n    \"type\": \"friend\",\n    \"summary\": \"The user has a friend named Rahul Ansari.\",\n    \"confidence\": 1.0,\n    \"updatedAt\": \"2026-01-31T22:17:58+05:30\"\n  }\n]"
+    }
+]
